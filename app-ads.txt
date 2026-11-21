@@ -1,3 +1,1 @@
-# AdMob hesabi acilinca bu satirin altina AdMob'un verdigi satiri yapistir.
-# Ornek (kendi pub numarani kullan):
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-9866287862616771, DIRECT, f08c47fec0942fa0
