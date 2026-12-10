@@ -14,7 +14,9 @@
   h1 img { width: 100%; max-width: 360px; height: auto; }
   p.sub { margin-top: 12px; color: #aaa; }
   a { color: #7fd4ff; }
-  .game { margin-top: 32px; padding: 16px; border: 1px solid #333; border-radius: 12px; }
+  .game { margin-top: 32px; padding: 16px; border: 1px solid #333; border-radius: 12px; display: flex; align-items: center; gap: 16px; }
+  .game-text { flex: 1; min-width: 0; }
+  .game-icon { flex: none; width: 96px; height: 96px; border-radius: 20px; }
 </style>
 </head>
 <body>
@@ -24,11 +26,14 @@
   </header>
 
   <div class="game">
-    <h2>Thorny Survival: Neon Swarm</h2>
-    <p>Survive the neon swarm! Level up, combine thorn powers and beat the final boss.</p>
-    <!-- Oyun yayınlanınca bu satırı aç ve linki düzelt:
-    <p><a href="https://play.google.com/store/apps/details?id=com.ugrinteractive.thornysurvival">Get it on Google Play</a></p>
-    -->
+    <div class="game-text">
+      <h2>Thorny Survival: Neon Swarm</h2>
+      <p>Survive the neon swarm! Level up, combine thorn powers and beat the final boss.</p>
+      <!-- Oyun yayınlanınca bu satırı aç ve linki düzelt:
+      <p><a href="https://play.google.com/store/apps/details?id=com.ugrinteractive.thornysurvival">Get it on Google Play</a></p>
+      -->
+    </div>
+    <img class="game-icon" src="thorny-survival-icon.png" width="96" height="96" alt="Thorny Survival icon">
   </div>
 
   <p style="margin-top:40px">
